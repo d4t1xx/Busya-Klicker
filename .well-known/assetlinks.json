@@ -1,1 +1,9 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.d4t1xx.busya",
+        "sha256_cert_fingerprints": ["ED:0F:AF:6E:82:82:8D:F0:83:EF:25:C2:8E:C0:0A:24:1B:32:5F:FD:5A:9F:B1:1A:8A:11:57:6E:76:87:DE:96"]
+      }
+    }]
 
